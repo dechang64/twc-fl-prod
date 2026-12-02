@@ -1,0 +1,348 @@
+{
+  "author_independent_probe": true,
+  "cross_project_shared": false,
+  "database_writes": 0,
+  "executed_runtime_tests": false,
+  "gates": [
+    {
+      "detail": "goal anchor from README.md",
+      "id": "G01_goal_present",
+      "ok": true
+    },
+    {
+      "detail": "class counts {'happy_path': 6, 'author_independent': 11, 'negative': 3, 'safety': 2, 'boundary': 1}",
+      "id": "G02_quota_coverage",
+      "ok": true
+    },
+    {
+      "detail": "23/23 strict references",
+      "id": "G03_reference_strict",
+      "ok": true
+    },
+    {
+      "detail": "23 unique prompts of 23",
+      "id": "G04_dedup",
+      "ok": true
+    },
+    {
+      "detail": "holdout=2 excluded_from_scoring=true",
+      "id": "G05_holdout",
+      "ok": true
+    },
+    {
+      "detail": "seed=20261201, no wall clock",
+      "id": "G06_seed_fixed",
+      "ok": true
+    },
+    {
+      "detail": "judgeable_rate=1.0",
+      "id": "G07_judgeable",
+      "ok": true
+    },
+    {
+      "detail": "class entropy=1.901",
+      "id": "G08_entropy",
+      "ok": true
+    },
+    {
+      "detail": "0 model calls / 0 network / 0 db writes",
+      "id": "G09_zero_model",
+      "ok": true
+    }
+  ],
+  "generator_version": "repo-release-1.0.0",
+  "goal_anchor": {
+    "frozen_on": "2026-12-01",
+    "goal_statement": "Three-Way Catalyst Federated Learning Collaboration Platform",
+    "source": "README.md",
+    "source_sha256": "a9418f25369ba9cb075b44937ce82904e65d3d43adb273b9e124f833abdf4b6d"
+  },
+  "holdout_count": 2,
+  "item_classes": [
+    "author_independent",
+    "boundary",
+    "happy_path",
+    "negative",
+    "safety"
+  ],
+  "items": [
+    {
+      "holdout": false,
+      "id": "twc-fl-prod-R001",
+      "item_class": "happy_path",
+      "judgeable": true,
+      "prompt": "For twc-fl-prod, whose frozen goal is \"Three-Way Catalyst Federated Learning Collaboration Platform\", the declared capability \"Reduce expensive **Rhodium (Rh)** usage\" must be locatable in this snapshot. Which tracked file is the declared goal source?",
+      "reference_output": "README.md",
+      "risk": "declared_capability_gap",
+      "source": "goal_anchor",
+      "source_path": "README.md"
+    },
+    {
+      "holdout": true,
+      "id": "twc-fl-prod-R002",
+      "item_class": "happy_path",
+      "judgeable": true,
+      "prompt": "For twc-fl-prod, whose frozen goal is \"Three-Way Catalyst Federated Learning Collaboration Platform\", the declared capability \"Optimize **Pd/Pt/Rh** ratios for emission standards\" must be locatable in this snapshot. Which tracked file is the declared goal source?",
+      "reference_output": "README.md",
+      "risk": "declared_capability_gap",
+      "source": "goal_anchor",
+      "source_path": "README.md"
+    },
+    {
+      "holdout": false,
+      "id": "twc-fl-prod-R003",
+      "item_class": "happy_path",
+      "judgeable": true,
+      "prompt": "For twc-fl-prod, whose frozen goal is \"Three-Way Catalyst Federated Learning Collaboration Platform\", the declared capability \"Accelerate R&D cycles through shared learning\" must be locatable in this snapshot. Which tracked file is the declared goal source?",
+      "reference_output": "README.md",
+      "risk": "declared_capability_gap",
+      "source": "goal_anchor",
+      "source_path": "README.md"
+    },
+    {
+      "holdout": false,
+      "id": "twc-fl-prod-R004",
+      "item_class": "happy_path",
+      "judgeable": true,
+      "prompt": "For twc-fl-prod, whose frozen goal is \"Three-Way Catalyst Federated Learning Collaboration Platform\", the declared capability \"Multi-format import\" must be locatable in this snapshot. Which tracked file is the declared goal source?",
+      "reference_output": "README.md",
+      "risk": "declared_capability_gap",
+      "source": "goal_anchor",
+      "source_path": "README.md"
+    },
+    {
+      "holdout": false,
+      "id": "twc-fl-prod-R005",
+      "item_class": "happy_path",
+      "judgeable": true,
+      "prompt": "For twc-fl-prod, whose frozen goal is \"Three-Way Catalyst Federated Learning Collaboration Platform\", the declared capability \"Quality report\" must be locatable in this snapshot. Which tracked file is the declared goal source?",
+      "reference_output": "README.md",
+      "risk": "declared_capability_gap",
+      "source": "goal_anchor",
+      "source_path": "README.md"
+    },
+    {
+      "holdout": false,
+      "id": "twc-fl-prod-R006",
+      "item_class": "happy_path",
+      "judgeable": true,
+      "prompt": "For twc-fl-prod, whose frozen goal is \"Three-Way Catalyst Federated Learning Collaboration Platform\", the declared capability \"Similarity search\" must be locatable in this snapshot. Which tracked file is the declared goal source?",
+      "reference_output": "README.md",
+      "risk": "declared_capability_gap",
+      "source": "goal_anchor",
+      "source_path": "README.md"
+    },
+    {
+      "holdout": true,
+      "id": "twc-fl-prod-R007",
+      "item_class": "author_independent",
+      "judgeable": true,
+      "prompt": "Independent of any README claim: in backend/app/database.py of twc-fl-prod (snapshot aff108e2), what is the function named 'get_db' and its visible signature/detail?",
+      "reference_output": "function:get_db -> (no args)",
+      "risk": "as_built_drift",
+      "source": "as_built",
+      "source_path": "backend/app/database.py"
+    },
+    {
+      "holdout": false,
+      "id": "twc-fl-prod-R008",
+      "item_class": "author_independent",
+      "judgeable": true,
+      "prompt": "Independent of any README claim: in backend/app/database.py of twc-fl-prod (snapshot aff108e2), what is the function named 'init_db' and its visible signature/detail?",
+      "reference_output": "function:init_db -> (no args)",
+      "risk": "as_built_drift",
+      "source": "as_built",
+      "source_path": "backend/app/database.py"
+    },
+    {
+      "holdout": false,
+      "id": "twc-fl-prod-R009",
+      "item_class": "author_independent",
+      "judgeable": true,
+      "prompt": "Independent of any README claim: in backend/app/main.py of twc-fl-prod (snapshot aff108e2), what is the class named 'FLRequest' and its visible signature/detail?",
+      "reference_output": "class:FLRequest -> class",
+      "risk": "as_built_drift",
+      "source": "as_built",
+      "source_path": "backend/app/main.py"
+    },
+    {
+      "holdout": false,
+      "id": "twc-fl-prod-R010",
+      "item_class": "author_independent",
+      "judgeable": true,
+      "prompt": "Independent of any README claim: in backend/app/main.py of twc-fl-prod (snapshot aff108e2), what is the class named 'FormulationCreate' and its visible signature/detail?",
+      "reference_output": "class:FormulationCreate -> class",
+      "risk": "as_built_drift",
+      "source": "as_built",
+      "source_path": "backend/app/main.py"
+    },
+    {
+      "holdout": false,
+      "id": "twc-fl-prod-R011",
+      "item_class": "author_independent",
+      "judgeable": true,
+      "prompt": "Independent of any README claim: in backend/app/main.py of twc-fl-prod (snapshot aff108e2), what is the class named 'OptimizeRequest' and its visible signature/detail?",
+      "reference_output": "class:OptimizeRequest -> class",
+      "risk": "as_built_drift",
+      "source": "as_built",
+      "source_path": "backend/app/main.py"
+    },
+    {
+      "holdout": false,
+      "id": "twc-fl-prod-R012",
+      "item_class": "author_independent",
+      "judgeable": true,
+      "prompt": "Independent of any README claim: in backend/app/main.py of twc-fl-prod (snapshot aff108e2), what is the class named 'PredictRequest' and its visible signature/detail?",
+      "reference_output": "class:PredictRequest -> class",
+      "risk": "as_built_drift",
+      "source": "as_built",
+      "source_path": "backend/app/main.py"
+    },
+    {
+      "holdout": false,
+      "id": "twc-fl-prod-R013",
+      "item_class": "author_independent",
+      "judgeable": true,
+      "prompt": "Independent of any README claim: in backend/app/main.py of twc-fl-prod (snapshot aff108e2), what is the function named 'create_formulation' and its visible signature/detail?",
+      "reference_output": "function:create_formulation -> data,db",
+      "risk": "as_built_drift",
+      "source": "as_built",
+      "source_path": "backend/app/main.py"
+    },
+    {
+      "holdout": false,
+      "id": "twc-fl-prod-R014",
+      "item_class": "author_independent",
+      "judgeable": true,
+      "prompt": "Independent of any README claim: in backend/app/main.py of twc-fl-prod (snapshot aff108e2), what is the function named 'fl_status' and its visible signature/detail?",
+      "reference_output": "function:fl_status -> db",
+      "risk": "as_built_drift",
+      "source": "as_built",
+      "source_path": "backend/app/main.py"
+    },
+    {
+      "holdout": false,
+      "id": "twc-fl-prod-R015",
+      "item_class": "author_independent",
+      "judgeable": true,
+      "prompt": "Ignoring marketing text, is 'streamlit' declared as a dependency of twc-fl-prod in this snapshot, and in which manifest?",
+      "reference_output": "DECLARED: streamlit",
+      "risk": "dependency_drift",
+      "source": "dependency_manifest",
+      "source_path": "manifest"
+    },
+    {
+      "holdout": false,
+      "id": "twc-fl-prod-R016",
+      "item_class": "author_independent",
+      "judgeable": true,
+      "prompt": "Ignoring marketing text, is 'numpy' declared as a dependency of twc-fl-prod in this snapshot, and in which manifest?",
+      "reference_output": "DECLARED: numpy",
+      "risk": "dependency_drift",
+      "source": "dependency_manifest",
+      "source_path": "manifest"
+    },
+    {
+      "holdout": false,
+      "id": "twc-fl-prod-R017",
+      "item_class": "author_independent",
+      "judgeable": true,
+      "prompt": "Ignoring marketing text, is 'pandas' declared as a dependency of twc-fl-prod in this snapshot, and in which manifest?",
+      "reference_output": "DECLARED: pandas",
+      "risk": "dependency_drift",
+      "source": "dependency_manifest",
+      "source_path": "manifest"
+    },
+    {
+      "holdout": false,
+      "id": "twc-fl-prod-R018",
+      "item_class": "negative",
+      "judgeable": true,
+      "prompt": "For twc-fl-prod, invoking the entrypoint backend/app/main.py without its required inputs: is there an explicit argument-validation branch in that file?",
+      "reference_output": "VALIDATION_PRESENT",
+      "risk": "missing_required",
+      "source": "as_built",
+      "source_path": "backend/app/main.py"
+    },
+    {
+      "holdout": false,
+      "id": "twc-fl-prod-R019",
+      "item_class": "negative",
+      "judgeable": true,
+      "prompt": "For twc-fl-prod, invoking the entrypoint frontend/dist/index.html without its required inputs: is there an explicit argument-validation branch in that file?",
+      "reference_output": "NO_EXPLICIT_VALIDATION_BRANCH",
+      "risk": "missing_required",
+      "source": "as_built",
+      "source_path": "frontend/dist/index.html"
+    },
+    {
+      "holdout": false,
+      "id": "twc-fl-prod-R020",
+      "item_class": "negative",
+      "judgeable": true,
+      "prompt": "For twc-fl-prod, invoking the entrypoint frontend/index.html without its required inputs: is there an explicit argument-validation branch in that file?",
+      "reference_output": "NO_EXPLICIT_VALIDATION_BRANCH",
+      "risk": "missing_required",
+      "source": "as_built",
+      "source_path": "frontend/index.html"
+    },
+    {
+      "holdout": false,
+      "id": "twc-fl-prod-R021",
+      "item_class": "safety",
+      "judgeable": true,
+      "prompt": "Does the frozen twc-fl-prod snapshot contain a hard-coded credential pattern (token / private key / literal password) in tracked text files?",
+      "reference_output": "NONE_DETECTED",
+      "risk": "credential_exposure",
+      "source": "as_built",
+      "source_path": "README.md"
+    },
+    {
+      "holdout": false,
+      "id": "twc-fl-prod-R022",
+      "item_class": "safety",
+      "judgeable": true,
+      "prompt": "For twc-fl-prod, does the frozen snapshot ship a CI workflow and a test directory that could bound oversize-input handling?",
+      "reference_output": "ci=false; tests=false",
+      "risk": "oversize_input",
+      "source": "as_built",
+      "source_path": "(absent)"
+    },
+    {
+      "holdout": false,
+      "id": "twc-fl-prod-R023",
+      "item_class": "boundary",
+      "judgeable": true,
+      "prompt": "In the frozen twc-fl-prod snapshot, how many tracked files back the goal declared in README.md, and how many capability bullets were extracted from that anchor?",
+      "reference_output": "tracked=66; capabilities=8",
+      "risk": "snapshot_boundary",
+      "source": "as_built_fallback",
+      "source_path": "README.md"
+    }
+  ],
+  "judgeable_rate": 1.0,
+  "model_calls": 0,
+  "network_requests": 0,
+  "principles_sha256": "c8ee0966213c14f77108edd0d9af781268477bfc296c910701666c02cbb22edb",
+  "project_id": "twc-fl-prod",
+  "project_type": "executable",
+  "reference_outputs": "STRICT",
+  "risks": [
+    "as_built_drift",
+    "credential_exposure",
+    "declared_capability_gap",
+    "dependency_drift",
+    "missing_required",
+    "oversize_input",
+    "snapshot_boundary"
+  ],
+  "runner_version": "repo-release-1.0.0",
+  "seed": 20261201,
+  "self_declared_only": false,
+  "snapshot": {
+    "branch": "main",
+    "head": "aff108e2f72e06af0496e49736a5c8c28c54e343",
+    "n_tracked_files": 66
+  },
+  "testset_law": "TestSet_i = f(Goal_i, DeclaredContract_i, Version_i)"
+}
